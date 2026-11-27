@@ -33,8 +33,6 @@ jQuery.fn.dataTable.Api.register('MakeCellsEditable()', function (settings) {
             var cell = table.cell($(callingElement).parents('td, th'));
             var columnIndex = cell.index().column;
             var inputField =getInputField(callingElement);
-
-            // Update
             var newValue = inputField.val();
             if (!newValue && ((settings.allowNulls) && settings.allowNulls != true)) {
                 // If columns specified
